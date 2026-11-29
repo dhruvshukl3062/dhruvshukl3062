@@ -1,4 +1,4 @@
-\<h1 align="center">Hey, I'm Dhruv Shukla 👋</h1>
+<h1 align="center">Hey, I'm Dhruv Shukla 👋</h1>
 <p align="center"><b>Computer Science @ University of Waterloo</b><br>Building at the intersection of AI, infrastructure and product engineering.</p>
 <p align="center">
   <a href="https://dhruv-shukla.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-24292f?style=for-the-badge&logo=vercel&logoColor=white"></a>
